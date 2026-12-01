@@ -48,7 +48,7 @@ The dataset is a retail sales transactional dataset containing order-level recor
 
 ## Dataset Highlights
 
-- **Total Transactions:** 1,994
+- **Total Transactions:** 1,194
 - **Categories:** 3 (Furniture, Electronics, Office Supplies)
 - **Time Span:** 5 Years
 - **Total Revenue:** $6,182,639
@@ -59,15 +59,15 @@ The dataset is a retail sales transactional dataset containing order-level recor
 
 ## Data Cleaning Steps
 
-- Checked and handled null values
-- Removed duplicate records
-- Renamed the **Amount** column to **Revenue**
-- Verified data types across numeric, categorical, and date columns
-- Extracted **Year** and **Month** from **Order Date**
-- Treated each row as an independent transaction (Order ID not used for aggregation)
-- Detected and reviewed negative profit entries
-- Identified and treated outliers using boxplots
-- Exported the cleaned dataset using `to_csv()` for Power BI
+## Data Cleaning Steps
+- Checked for null values (none found)
+- Checked for duplicate records (none found)
+- Verified data types across numeric, categorical and date columns
+- Converted Order Date to datetime and extracted Year and Month
+- Checked for negative profit entries (none found)
+- Inspected outliers with boxplots (no extreme values requiring removal)
+- Treated each row as an independent transaction, since Order ID is not unique per customer
+- Exported the cleaned dataset with to_csv() for Power BI
 
 ---
 
