@@ -47,17 +47,14 @@ The dataset is a retail sales transactional dataset containing order-level recor
 ---
 
 ## Dataset Highlights
-
-- **Total Transactions:** 1,194
-- **Categories:** 3 (Furniture, Electronics, Office Supplies)
-- **Time Span:** 5 Years
-- **Total Revenue:** $6,182,639
-- **Total Profit:** $1,610,697
-- **Overall Profit Margin:** 26%
+- Total Transactions: 1,194
+- Categories: 3 (Furniture, Electronics, Office Supplies)
+- Time Span: 61 months (2020–2025, with partial first and last years)
+- Total Revenue: $6,182,639
+- Total Profit: $1,610,697
+- Overall Profit Margin: 26%
 
 ---
-
-## Data Cleaning Steps
 
 ## Data Cleaning Steps
 - Checked for null values (none found)
@@ -127,28 +124,26 @@ An interactive dashboard featuring dynamic filtering and custom DAX measures.
 ---
 
 ## Key Insights
-
-- Revenue distribution across categories is fairly balanced.
-- Order volume remains relatively low across the five-year period, indicating room to increase purchase frequency.
-- Overall profit margin is a healthy **26%**.
-- Illinois generates the highest revenue.
-- Debit Card is the most frequently used payment method.
-- Sales consistently peak during early summer and December, reflecting seasonal shopping behavior.
-- Electronics sub-categories (Laptops, Phones, Electronic Games, and Printers) contribute relatively less profit compared to their sales volume, suggesting margin compression.
+- Revenue is evenly split across categories (about $2.0–2.1M each).
+- Profit margin is 26% overall and stable by category (25–27%); Phones are the main exception at 22.6%.
+- New York leads revenue ($1.13M); Florida leads profit ($309K) with the highest margin (28.3%).
+- Debit Card, Credit Card and UPI are almost tied in usage.
+- Revenue peaks in October and December and dips in September and November.
+- 37% of customers purchased more than once.
 
 ---
 
 ## Recommendations
-
-- Reprice Electronics sub-categories (Laptops, Phones, Electronic Games, and Printers) to improve profitability.
-- Launch seasonal campaigns during **Q4 (September–December)**, including Halloween, Black Friday, Cyber Monday, and Christmas promotions.
-- Increase year-round order volume through loyalty programs, bundles, and customer retention strategies.
-
+1. Review Phones pricing and costs (22.6% margin vs 26% average, about $17K potential profit).
+2. Run Black Friday and Cyber Monday campaigns to lift November, and keep October and December promotions.
+3. Build loyalty programs to convert the 63% of one-time buyers.
+4. Investigate low margins in Ohio and Illinois.
 ---
 
 ## Notes
 
-The dataset does not include a continuous date table by default. Year-over-Year (YoY) measures were created using manual DAX calculations alongside a dedicated Date dimension table with `SAMEPERIODLASTYEAR()`.
+1. The dataset does not include a continuous date table by default. Year-over-Year (YoY) measures were created using manual DAX calculations alongside a dedicated Date dimension table with `SAMEPERIODLASTYEAR()`.
+2. Customers are identified by name, and the dataset appears synthetic: Order ID is not unique per customer
 
 ---
 
