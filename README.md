@@ -134,10 +134,10 @@ An interactive dashboard featuring dynamic filtering and custom DAX measures.
 ---
 
 ## Recommendations
-1. Review Phones pricing and costs (22.6% margin vs 26% average, about $17K potential profit).
-2. Run Black Friday and Cyber Monday campaigns to lift November, and keep October and December promotions.
-3. Build loyalty programs to convert the 63% of one-time buyers.
-4. Investigate low margins in Ohio and Illinois.
+- Review Phones pricing and costs (22.6% margin vs 26% average, about $17K potential profit).
+- Run Black Friday and Cyber Monday campaigns to lift November, and keep October and December promotions.
+- Build loyalty programs to convert the 63% of one-time buyers.
+- Investigate low margins in Ohio and Illinois.
 ---
 
 ## Notes
