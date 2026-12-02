@@ -12,7 +12,7 @@ It covers data cleaning and exploratory data analysis using Python, followed by 
 
 ## Tools & Technologies
 
-- Python (pandas, matplotlib, seaborn)
+- Python (pandas, matplotlib, seaborn,numpy)
 - Jupyter Notebook (via VS Code)
 - Power BI Desktop (Interactive Dashboard, DAX Measures)
 - CSV — data storage & exchange format
